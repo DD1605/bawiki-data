@@ -1047,14 +1047,14 @@
     "star": 3,
     "path": "kokoro",
     "is_limited": [0, 0, 0],
-    "is_released": [true, false, false]
+    "is_released": [true, true, false]
   },
   "10150": {
     "name": "琴音",
     "star": 3,
     "path": "kotone",
     "is_limited": [0, 0, 0],
-    "is_released": [true, false, false]
+    "is_released": [true, true, false]
   },
   "10151": {
     "name": "安娜",
@@ -1081,6 +1081,13 @@
     "name": "マナミ",
     "star": 3,
     "path": "manami",
+    "is_limited": [0, 0, 0],
+    "is_released": [true, false, false]
+  },
+  "10155": {
+    "name": "シミコ（マジカル）",
+    "star": 3,
+    "path": "shimiko_magical",
     "is_limited": [0, 0, 0],
     "is_released": [true, false, false]
   },
