@@ -1091,6 +1091,13 @@
     "is_limited": [0, 0, 0],
     "is_released": [true, false, false]
   },
+  "10156": {
+    "name": "イクミ",
+    "star": 3,
+    "path": "ikumi",
+    "is_limited": [0, 0, 0],
+    "is_released": [true, false, false]
+  },
   "13000": {
     "name": "茜",
     "star": 2,
@@ -1775,7 +1782,7 @@
     "star": 3,
     "path": "kasumi_swimsuit",
     "is_limited": [0, 0, 0],
-    "is_released": [true, false, false]
+    "is_released": [true, true, false]
   },
   "20062": {
     "name": "艾莉娜",
@@ -1795,6 +1802,13 @@
     "name": "ウララ",
     "star": 3,
     "path": "urara",
+    "is_limited": [0, 0, 0],
+    "is_released": [true, false, false]
+  },
+  "20065": {
+    "name": "マミ",
+    "star": 3,
+    "path": "mami",
     "is_limited": [0, 0, 0],
     "is_released": [true, false, false]
   },
