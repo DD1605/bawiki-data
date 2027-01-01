@@ -46,6 +46,8 @@ jobs:
           else
             pdm run sh scripts/pre-deploy.sh
           fi
+      - name: Sync GameKee student names
+        run: pdm run python -m scripts.tools.compare_stu_list --write
       - name: Format with Prettier
         run: prettier -c -w .
       - name: Commit changes

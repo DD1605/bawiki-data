@@ -2,7 +2,7 @@ from pathlib import Path
 from typing import TypedDict
 
 SCHALE_URL = "https://schaledb.com/"
-GAMEKEE_URL = "https://ba.gamekee.com/"
+GAMEKEE_URL = "https://gamekee.com/"
 
 SCRIPT_PATH = Path(__file__).parent.parent
 ROOT_PATH = SCRIPT_PATH.parent
@@ -20,6 +20,7 @@ EMOJI_JSON_PATH = DATA_PATH / "emoji.json"
 MANGA_JSON_PATH = DATA_PATH / "manga.json"
 GACHA_JSON_PATH = DATA_PATH / "gacha.json"
 STUDENT_ID_MAP_JSON_PATH = DATA_PATH / "student_id_map.json"
+SCHALE_TO_GAMEKEE_JSON_PATH = DATA_PATH / "schale_to_gamekee.json"
 
 
 class Manga(TypedDict):
